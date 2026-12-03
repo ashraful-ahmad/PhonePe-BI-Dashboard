@@ -3,8 +3,8 @@
 An interactive Power BI dashboard that analyses **300,000 UPI-style payment transactions** from **~108K users** to track transaction volume, value, success rate, service mix, and user demographics.
 
 ![Dashboard preview](images/Dashboard.png)
-![Service tooltip](images/Tooltip-1.png)
-![Age segment tooltip](images/Tooltip-2.png)
+![Service tooltip](images/Tooltip_1.png)
+![Age segment tooltip](images/Tooltip_2.png)
 
 
 ## Business Questions Answered
@@ -39,7 +39,7 @@ Star schema with two fact/dimension tables and a custom date table.
 
 Relationships: `All_Users[User_ID]` → `All_Transactions[User_ID]` (one-to-many), `Date_Table[Date]` → `All_Transactions[Date]` (one-to-many).
 
-> Dataset note: <!-- state the source, e.g. Kaggle link. User names look synthetic, so say so here. -->
+> Dataset note: The Dataset is not real it is made using AI based on real service and segments.
 
 ## DAX Measures
 ```dax
