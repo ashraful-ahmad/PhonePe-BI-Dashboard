@@ -2,7 +2,10 @@
 
 An interactive Power BI dashboard that analyses **300,000 UPI-style payment transactions** from **~108K users** to track transaction volume, value, success rate, service mix, and user demographics.
 
-![Dashboard preview](images/dashboard.png)
+![Dashboard preview](images/Dashboard.png)
+![Service tooltip](images/Tooltip-1.png)
+![Age segment tooltip](images/Tooltip-2.png)
+
 
 ## Business Questions Answered
 - How are transaction volume and value trending month over month?
